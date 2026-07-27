@@ -53,20 +53,20 @@
         "test-compile": "tsc -p ./"
     },
     "dependencies": {
-        "follow-redirects": "^1.5.10",
-        "https-proxy-agent": "^2.2.1",
+        "follow-redirects": "^1.16.0",
+        "https-proxy-agent": "^2.2.3",
         "maven": "^4.4.1",
-        "xml2js": "^0.4.19"
+        "xml2js": "^0.5.0"
     },
     "devDependencies": {
         "@types/mocha": "^2.2.42",
         "@types/node": "^7.10.2",
-        "ts-loader": "^5.4.4",
+        "ts-loader": "^9.6.2",
         "tslint": "^5.8.0",
         "typescript": "^2.6.1",
-        "vscode": "^1.1.26",
-        "webpack": "^4.30.0",
-        "webpack-cli": "^3.3.1"
+        "vscode": "^1.1.37",
+        "webpack": "^5.109.0",
+        "webpack-cli": "^7.2.1"
     },
     "icon": "CodeCompass.png"
 }
